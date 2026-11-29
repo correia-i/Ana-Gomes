@@ -16,6 +16,7 @@
     flex: 0 0 190px;        /* <-- mesma largura dos dois lados */
     display: flex;
     align-items: center;
+      transform: translateY(6px);
 }
 
 .logo {
@@ -66,8 +67,10 @@
 
 .icons {
     justify-content: flex-end;
-    gap: 24px;                  /* aumenta gap para “encher” mais */
-}
+    gap: 24px;   
+    transform: translateY(2px);
+}               /* aumenta gap para “encher” mais */
+
 
 
 .icons i {
@@ -90,7 +93,7 @@
 }
 
 .hero-text {
-    width: 55%;
+    width: 70%;
     padding: 80px 60px;
      background: #f7f7f7;
     display: flex;
@@ -100,13 +103,16 @@
 
 .hero-text h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 60px;          
+    font-size: 44px;          
     line-height: 1.1;
+    width: 100%;
 }
+
+
 
 .hero-text p {
     font-family: 'Playfair Display', serif;
-  font-size: 42px;            
+  font-size: 26px;            
     margin-top: 25px;
     font-weight: 300;
 }
@@ -150,16 +156,17 @@
 .destaque-grid {
     max-width: 900px;
     margin: 0 auto;
-    columns: 3;             
+    columns: 3;
     column-gap: 18px;
 }
 
-
 .destaque-grid img {
     width: 100%;
-    margin-bottom: 25px;
+    height: auto;
+    margin-bottom: 18px;
     border-radius: 4px;
     display: block;
+    break-inside: avoid;
 }
 
 
@@ -591,11 +598,13 @@
 
 /* PÁGINA SOBRE A FOTÓGRAFA */
 .sobre-sec {
-  background-color: #f7f7f7;
-
-  min-height: 100vh; /* 👈 ISTO */
-  display: flex;
-  align-items: center;
+      background-color: #f7f7f7;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+    padding-bottom: 20px;
+    box-sizing: border-box;
 }
 
 .sobre-container {
@@ -680,14 +689,14 @@
     background: #f7f7f7;
     padding: 50px 0;
     text-align: center;
-    margin-top: 70px;
+    margin-top: 50px;
       padding-bottom: 150px;
 }
 
 .titulo-sec {
     font-family: 'Playfair Display', serif;
-   font-size: 30px;
-   margin-top: 30px;
+   font-size: 35px;
+   margin-top: 20px;
     margin-bottom: 50px;
 }
 
@@ -1264,7 +1273,7 @@ font-size: 20px;
 
 .portfolio h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 36px;
+    font-size: 35px;
     margin-bottom: 35px;
 }
 
